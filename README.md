@@ -34,3 +34,5 @@ To install the Git Hooks used, just open your terminal, locate the folder of the
 `ln -s ./pre-commit.sh .git/hooks/pre-commit`
 
 
+
+
